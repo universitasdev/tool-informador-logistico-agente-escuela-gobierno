@@ -1,0 +1,10 @@
+{
+  "name": "metadata-tool",
+  "version": "1.0.0",
+  "description": "Cloud Function para obtener metadatos de cursos.",
+  "main": "index.js",
+  "dependencies": {
+    "@google-cloud/functions-framework": "^3.0.0",
+    "@google-cloud/storage": "^7.0.0"
+  }
+}
